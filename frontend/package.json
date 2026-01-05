@@ -2,6 +2,7 @@
   "name": "fueleu-frontend",
   "version": "1.0.0",
   "description": "FuelEU Maritime Compliance Dashboard",
+  "author": "Shashi Bhushan Jha",
   "type": "module",
   "scripts": {
     "dev": "vite",

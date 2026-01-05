@@ -2,7 +2,7 @@
 
 ## Project: FuelEU Maritime Compliance Platform
 
-**Author:** Bhushan Arc  
+**Author:** Shashi Bhushan Jha  
 **Date:** January 5, 2026  
 **AI Tools Used:** GitHub Copilot, Claude Code
 
